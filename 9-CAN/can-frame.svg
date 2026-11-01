@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="235" viewBox="0 0 1080 235" role="img" aria-labelledby="title desc">
+  <title id="title">Classic CAN 2.0 standard data frame</title>
+  <desc id="desc">A frame from start of frame through end of frame, showing arbitration, control, data, CRC, acknowledgement, and delimiters.</desc>
+  <defs>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #172033; }
+      .label { font-size: 14px; font-weight: 600; }
+      .sub { font-size: 12px; fill: #475569; }
+      .bit { font-size: 11px; fill: #334155; }
+      .box { stroke: #fff; stroke-width: 2; rx: 7; }
+    </style>
+  </defs>
+  <rect width="1080" height="235" rx="14" fill="#f8fafc"/>
+  <text x="28" y="34" font-size="18" font-weight="700">Classic CAN 2.0 · Standard data frame (11-bit ID)</text>
+  <g transform="translate(28 68)">
+    <rect class="box" x="0" y="0" width="98" height="68" fill="#dbeafe"/><text class="label" x="49" y="25" text-anchor="middle">SOF</text><text class="sub" x="49" y="47" text-anchor="middle">1 bit</text>
+    <rect class="box" x="98" y="0" width="198" height="68" fill="#bfdbfe"/><text class="label" x="197" y="25" text-anchor="middle">Arbitration</text><text class="sub" x="197" y="47" text-anchor="middle">Identifier + RTR · 12 bits</text>
+    <rect class="box" x="296" y="0" width="150" height="68" fill="#c7d2fe"/><text class="label" x="371" y="25" text-anchor="middle">Control</text><text class="sub" x="371" y="47" text-anchor="middle">IDE, r0, DLC · 6 bits</text>
+    <rect class="box" x="446" y="0" width="206" height="68" fill="#bbf7d0"/><text class="label" x="549" y="25" text-anchor="middle">Data</text><text class="sub" x="549" y="47" text-anchor="middle">0–8 bytes</text>
+    <rect class="box" x="652" y="0" width="120" height="68" fill="#fde68a"/><text class="label" x="712" y="25" text-anchor="middle">CRC</text><text class="sub" x="712" y="47" text-anchor="middle">15 + delimiter</text>
+    <rect class="box" x="772" y="0" width="128" height="68" fill="#fed7aa"/><text class="label" x="836" y="25" text-anchor="middle">ACK</text><text class="sub" x="836" y="47" text-anchor="middle">slot + delimiter</text>
+    <rect class="box" x="900" y="0" width="124" height="68" fill="#e2e8f0"/><text class="label" x="962" y="25" text-anchor="middle">EOF</text><text class="sub" x="962" y="47" text-anchor="middle">7 bits</text>
+    <text class="bit" x="49" y="91" text-anchor="middle">frame begins</text>
+    <text class="bit" x="197" y="91" text-anchor="middle">priority / meaning</text>
+    <text class="bit" x="371" y="91" text-anchor="middle">payload length</text>
+    <text class="bit" x="549" y="91" text-anchor="middle">application bytes</text>
+    <text class="bit" x="836" y="91" text-anchor="middle">receiver ACKs</text>
+    <text class="bit" x="962" y="91" text-anchor="middle">frame ends</text>
+  </g>
+  <text x="28" y="202" font-size="12" fill="#475569">Fields shown in order on the wire; bit stuffing is omitted. For a remote frame, the data field is absent.</text>
+</svg>

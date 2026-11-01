@@ -2,6 +2,10 @@
 
 This guide introduces the CAN concepts used by this example before walking through the firmware. The project uses CMSIS register definitions to configure the STM32F091 bxCAN peripheral, periodically transmit one classic CAN frame, and poll for frames received from other nodes. USART2 prints transmit and receive status to a serial terminal.
 
+![Classic CAN 2.0 standard data frame layout](can-frame.svg)
+
+The frame layout below shows the fields on the bus. In this project, bxCAN builds the frame fields and checks the received frame; the application supplies the identifier and payload. The CRC, ACK, and frame delimiters are handled by the controller.
+
 ## 1. CAN basics for this example
 
 ### A controller needs a transceiver
