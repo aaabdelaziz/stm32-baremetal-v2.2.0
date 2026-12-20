@@ -99,9 +99,20 @@ No transceiver and no second node are needed:
  Logic analyzer GND                         ─── any Nucleo GND pin
 ```
 
-The bench setup used for the results in this README:
+The bench setup used for the results in this README — the real connection (left) and the same wiring as a schematic (right):
 
-<img src="images/bench-setup.jpg" alt="Bench setup: NUCLEO-F091RC connected to a 24 MHz 8-channel USB logic analyzer, signal on PA12 and ground on a GND pin" width="750">
+<table>
+  <tr>
+    <th width="50%">Physical connection</th>
+    <th width="50%">Schematic</th>
+  </tr>
+  <tr>
+    <td><img src="images/bench-setup.jpg" alt="Bench setup: NUCLEO-F091RC connected to a 24 MHz 8-channel USB logic analyzer, signal on PA12 and ground on a GND pin" width="100%"></td>
+    <td><img src="images/wiring-schematic.svg" alt="Schematic: PA12 (CAN_TX) to logic analyzer CH1, GND to GND, PA11 unconnected, bxCAN internal loopback, both USB cables to the Mac" width="100%"></td>
+  </tr>
+</table>
+
+In the schematic, the red dashed path inside bxCAN is the **internal loopback** (`CAN1_LOOPBACK_TEST = 1`): the transmitted bits are fed back to the receiver inside the chip, so **PA11 stays unconnected** and only **PA12** needs a probe.
 
 - **Logic analyzer** — a low-cost **24 MHz, 8-channel USB logic analyzer** (bottom of the photo), used with Saleae Logic 2. Its 10-pin header is labelled CH1…CH8, CLK and GND.
 - **Blue wire** — analyzer **CH1** → **PA12 (CAN_TX)** on the right-hand morpho header **CN10** (outer column, 6th pin from the top).
@@ -124,7 +135,7 @@ Src/main.c            Periodic sender, RX polling/display, UART status
 Src/uart.c            Blocking USART2 driver used for status output
 Startup/              Cortex-M0 startup and interrupt vector table
 STM32F091RCTX_FLASH.ld Flash and RAM layout
-images/               Logic-analyzer and terminal screenshots used in this README
+images/               Bench photo, wiring schematic, logic-analyzer and terminal screenshots
 ```
 
 `Inc/clock_config.h` records the assumed 8 MHz system/APB1 clock. If the clock tree changes, recalculate the CAN BTR fields in `Src/can.c`; the bitrate must match the other bus nodes.
