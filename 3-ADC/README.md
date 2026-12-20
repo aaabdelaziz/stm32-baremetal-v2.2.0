@@ -127,7 +127,7 @@ ADC1->ISR
 ADC1->DR
 ```
 
-![ADC debugger live expression](../docs/images/3-adc-debugger-live-expression.png)
+<!-- TODO image not captured yet: "ADC debugger live expression" -> add ../docs/images/3-adc-debugger-live-expression.png and restore: ![ADC debugger live expression](../docs/images/3-adc-debugger-live-expression.png) -->
 
 Expected behavior:
 

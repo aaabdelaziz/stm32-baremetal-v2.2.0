@@ -86,7 +86,7 @@ Button pressed  -> PA5/LD2 on
 Button released -> PA5/LD2 off
 ```
 
-![Button LED hardware test](../docs/images/1-buttonledcontrol-hardware-test.png)
+<!-- TODO image not captured yet: "Button LED hardware test" -> add ../docs/images/1-buttonledcontrol-hardware-test.png and restore: ![Button LED hardware test](../docs/images/1-buttonledcontrol-hardware-test.png) -->
 
 Optional logic analyzer/oscilloscope check:
 
@@ -96,7 +96,7 @@ Channel 1 -> PC13
 Ground    -> Nucleo GND
 ```
 
-![Button LED analyzer capture](../docs/images/1-buttonledcontrol-analyzer-capture.png)
+<!-- TODO image not captured yet: "Button LED analyzer capture" -> add ../docs/images/1-buttonledcontrol-analyzer-capture.png and restore: ![Button LED analyzer capture](../docs/images/1-buttonledcontrol-analyzer-capture.png) -->
 
 ## Troubleshooting
 

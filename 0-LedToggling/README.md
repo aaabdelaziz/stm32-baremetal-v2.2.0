@@ -71,7 +71,7 @@ while (1)
 
 After flashing, LD2 should blink continuously.
 
-![LED hardware output](../docs/images/0-ledtoggling-hardware-output.png)
+<!-- TODO image not captured yet: "LED hardware output" -> add ../docs/images/0-ledtoggling-hardware-output.png and restore: ![LED hardware output](../docs/images/0-ledtoggling-hardware-output.png) -->
 
 If you use an oscilloscope or logic analyzer:
 
@@ -80,7 +80,7 @@ Probe/signal -> PA5
 Ground       -> Nucleo GND
 ```
 
-![LED PA5 oscilloscope capture](../docs/images/0-ledtoggling-pa5-oscilloscope.png)
+<!-- TODO image not captured yet: "LED PA5 oscilloscope capture" -> add ../docs/images/0-ledtoggling-pa5-oscilloscope.png and restore: ![LED PA5 oscilloscope capture](../docs/images/0-ledtoggling-pa5-oscilloscope.png) -->
 
 ## Troubleshooting
 

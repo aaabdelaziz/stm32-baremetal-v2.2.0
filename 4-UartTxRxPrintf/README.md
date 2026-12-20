@@ -171,7 +171,7 @@ Expected echo:
 RX: hello
 ```
 
-![UART TX/RX terminal echo](../docs/images/4-uarttxrx-terminal-echo.png)
+<!-- TODO image not captured yet: "UART TX/RX terminal echo" -> add ../docs/images/4-uarttxrx-terminal-echo.png and restore: ![UART TX/RX terminal echo](../docs/images/4-uarttxrx-terminal-echo.png) -->
 
 Exit `screen`:
 
@@ -208,7 +208,7 @@ Logic voltage:  3.3 V
 
 When the board prints the prompt, activity appears on TX. When you type into the terminal, activity appears on RX. When the firmware echoes the message, TX becomes active again.
 
-![UART TX/RX logic analyzer capture](../docs/images/4-uarttxrx-logic-analyzer-capture.png)
+<!-- TODO image not captured yet: "UART TX/RX logic analyzer capture" -> add ../docs/images/4-uarttxrx-logic-analyzer-capture.png and restore: ![UART TX/RX logic analyzer capture](../docs/images/4-uarttxrx-logic-analyzer-capture.png) -->
 
 ## Verified UART Echo Capture
 
