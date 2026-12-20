@@ -101,7 +101,7 @@ No transceiver and no second node are needed:
 
 The bench setup used for the results in this README:
 
-<img src="images/bench-setup.jpg" alt="Bench setup: NUCLEO-F091RC with logic analyzer probe on PA12 and ground on a GND pin" width="500">
+<img src="images/bench-setup.jpg" alt="Bench setup: NUCLEO-F091RC with logic analyzer probe on PA12 and ground on a GND pin" width="700">
 
 - **Blue wire** — logic analyzer signal channel, connected to **PA12 (CAN_TX)** on the CN10 morpho header.
 - **Green wire** — logic analyzer **GND**, connected to a **GND** pin of the CN6 power header.
