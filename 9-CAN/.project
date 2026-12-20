@@ -3,6 +3,7 @@
 	<name>9-CAN</name>
 	<comment></comment>
 	<projects>
+		<project>9-CAN</project>
 	</projects>
 	<buildSpec>
 		<buildCommand>

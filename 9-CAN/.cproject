@@ -116,7 +116,9 @@
 									<listOptionValue builtIn="false" value="STM32F091xC"/>
 								</option>
 								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.st.stm32cube.ide.mcu.gnu.managedbuild.tool.c.compiler.option.includepaths.1770791363" name="Include paths (-I)" superClass="com.st.stm32cube.ide.mcu.gnu.managedbuild.tool.c.compiler.option.includepaths" useByScannerDiscovery="false" valueType="includePath">
+									<listOptionValue builtIn="false" value="/Volumes/Main/MyBrain/Topics/SW/GitRepo/baremetal_stm32_v2.2.0_Projects/stm32-baremetal-v2.2.0/chip_headers/CMSIS/Include"/>
 									<listOptionValue builtIn="false" value="../Inc"/>
+									<listOptionValue builtIn="false" value="/Volumes/Main/MyBrain/Topics/SW/GitRepo/baremetal_stm32_v2.2.0_Projects/stm32-baremetal-v2.2.0/chip_headers/CMSIS/Device/ST/STM32F0xx/Include"/>
 									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/chip_headers/CMSIS/Include}&quot;"/>
 									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/chip_headers/CMSIS/Device/ST/STM32F0xx/Include}&quot;"/>
 								</option>
@@ -151,7 +153,9 @@
 					</sourceEntries>
 				</configuration>
 			</storageModule>
-			<storageModule moduleId="org.eclipse.cdt.core.externalSettings"/>
+			<storageModule moduleId="org.eclipse.cdt.core.externalSettings">
+				<externalSettings containerId="9-CAN;com.st.stm32cube.ide.mcu.gnu.managedbuild.config.exe.debug.1917147805" factoryId="org.eclipse.cdt.core.cfg.export.settings.sipplier"/>
+			</storageModule>
 		</cconfiguration>
 	</storageModule>
 	<storageModule moduleId="org.eclipse.cdt.core.pathentry"/>
