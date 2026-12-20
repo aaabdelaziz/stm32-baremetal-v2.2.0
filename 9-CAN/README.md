@@ -12,7 +12,7 @@ The frame layout above shows the fields on the bus. In this project, bxCAN build
 
 1. Leave `CAN1_LOOPBACK_TEST` set to `1U` in `Inc/can.h` (default in this repo).
 2. Build and flash. Open a terminal on the ST-LINK virtual COM port at 9600 8-N-1.
-3. Logic analyzer: **CH0 → PA12 (CAN_TX, CN10 pin 12)**, **GND → board GND**, CAN decoder at **125000 bit/s**, not inverted.
+3. Logic analyzer: **CH1 (Channel 0 in Logic 2) → PA12 (CAN_TX, CN10 pin 12)**, **GND → board GND**, CAN decoder at **125000 bit/s**, not inverted.
 4. Capture for at least 30 s (or trigger on a falling edge). One frame is sent at reset, then about every **23.7 s**.
 
 ## 1. CAN basics for this example
@@ -95,20 +95,21 @@ Set `CAN1_LOOPBACK_TEST` to `0U` and use a 3.3 V-compatible transceiver module t
 No transceiver and no second node are needed:
 
 ```text
- Logic analyzer CH0 ─── PA12 (CAN_TX, CN10 pin 12)
- Logic analyzer GND ─── any Nucleo GND pin
+ Logic analyzer CH1 (= Channel 0 in Logic 2) ─── PA12 (CAN_TX, CN10 pin 12)
+ Logic analyzer GND                         ─── any Nucleo GND pin
 ```
 
 The bench setup used for the results in this README:
 
-<img src="images/bench-setup.jpg" alt="Bench setup: NUCLEO-F091RC with logic analyzer probe on PA12 and ground on a GND pin" width="700">
+<img src="images/bench-setup.jpg" alt="Bench setup: NUCLEO-F091RC connected to a 24 MHz 8-channel USB logic analyzer, signal on PA12 and ground on a GND pin" width="750">
 
-- **Blue wire** — logic analyzer signal channel, connected to **PA12 (CAN_TX)** on the CN10 morpho header.
-- **Green wire** — logic analyzer **GND**, connected to a **GND** pin of the CN6 power header.
-- The board is powered and flashed through the ST-LINK USB cable (left), which also carries the UART status output.
+- **Logic analyzer** — a low-cost **24 MHz, 8-channel USB logic analyzer** (bottom of the photo), used with Saleae Logic 2. Its 10-pin header is labelled CH1…CH8, CLK and GND.
+- **Blue wire** — analyzer **CH1** → **PA12 (CAN_TX)** on the right-hand morpho header **CN10** (outer column, 6th pin from the top).
+- **Green wire** — analyzer **GND** → a **GND** pin on the left-hand morpho header **CN7**. Without a common ground the decoder only shows noise.
+- **USB cable** (top of the board, ST-LINK connector) — powers and flashes the board and carries the UART status output to the Mac.
 - The yellow and orange jumper wires are not needed for the loopback test.
 
-> **Channel numbering:** many low-cost logic analyzers print **CH1…CH8** on the case, while Saleae Logic 2 numbers channels from **0**. The input labelled CH1 on the hardware appears as **Channel 0** in the software. Select whichever software channel shows the PA12 signal (idle high) in the CAN analyzer settings.
+> **Channel numbering:** this analyzer prints **CH1…CH8** on the case, while Saleae Logic 2 numbers channels from **0**. The input labelled **CH1** on the hardware appears as **Channel 0** in the software, which is why the CAN analyzer in section 7 is set to Channel 0.
 
 ## 3. CMSIS and project structure
 
@@ -216,7 +217,7 @@ When loopback is active, `main()` also prints `LOOPBACK TEST MODE: frames on PA1
 
 | Setting | Value |
 | --- | --- |
-| Probe | CH0 → **PA12**, GND → board GND |
+| Probe | analyzer CH1 (Logic 2 Channel 0) → **PA12**, GND → board GND |
 | Sample rate | ≥ 2 MS/s (4–8 MS/s is fine) |
 | Threshold | 3.3 V |
 | Analyzer | **CAN**, Channel 0, Bit Rate **125000**, *Inverted (CAN High)* unchecked |
