@@ -99,6 +99,17 @@ No transceiver and no second node are needed:
  Logic analyzer GND ─── any Nucleo GND pin
 ```
 
+The bench setup used for the results in this README:
+
+<img src="images/bench-setup.jpg" alt="Bench setup: NUCLEO-F091RC with logic analyzer probe on PA12 and ground on a GND pin" width="500">
+
+- **Blue wire** — logic analyzer signal channel, connected to **PA12 (CAN_TX)** on the CN10 morpho header.
+- **Green wire** — logic analyzer **GND**, connected to a **GND** pin of the CN6 power header.
+- The board is powered and flashed through the ST-LINK USB cable (left), which also carries the UART status output.
+- The yellow and orange jumper wires are not needed for the loopback test.
+
+> **Channel numbering:** many low-cost logic analyzers print **CH1…CH8** on the case, while Saleae Logic 2 numbers channels from **0**. The input labelled CH1 on the hardware appears as **Channel 0** in the software. Select whichever software channel shows the PA12 signal (idle high) in the CAN analyzer settings.
+
 ## 3. CMSIS and project structure
 
 This is a register-level CMSIS project. `#include "stm32f0xx.h"` selects the STM32F091 definitions using the existing `STM32F091xC` compiler symbol. It provides the `CAN_TypeDef` register layout and `CAN` peripheral pointer, along with RCC and GPIO definitions. The firmware does not use HAL; it accesses registers such as `CAN->MCR`, `CAN->BTR`, and `CAN->sTxMailBox[0]` directly.
