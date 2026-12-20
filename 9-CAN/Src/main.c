@@ -69,6 +69,12 @@ int main(void)
     uart_tx_rx_init();
     uart_transmit("STM32F091 bxCAN send/receive demo\r\n");
     uart_transmit("CAN1: 125 kbit/s, standard TX ID 0x123\r\n");
+#if CAN1_LOOPBACK_TEST
+    /* ADDED: tell the user on the terminal that loopback test mode is active,
+     * so it is clear why TX is "acknowledged" without any second CAN node.
+     */
+    uart_transmit("LOOPBACK TEST MODE: frames on PA12, no transceiver needed\r\n");
+#endif
 
     if (!can1_init())
     {

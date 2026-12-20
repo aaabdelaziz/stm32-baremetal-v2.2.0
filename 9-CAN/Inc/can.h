@@ -6,6 +6,21 @@
 
 #define CAN1_BITRATE       125000U
 
+/* ---------------------------------------------------------------------------
+ * LOOPBACK TEST MODE  (added for logic-analyzer testing without a transceiver)
+ *
+ *   1 = Loopback ON : the CAN controller feeds its own transmitted bits back
+ *                     to itself INSIDE the chip. It does not need anything on
+ *                     PA11 (CAN_RX) and does not need another node to ACK.
+ *                     The frame is STILL driven out on PA12 (CAN_TX), so a
+ *                     logic analyzer on PA12 shows the complete frame.
+ *                     The board also receives its own frame (UART "CAN RX").
+ *
+ *   0 = Loopback OFF: normal CAN operation. Use this when a real transceiver
+ *                     and a second CAN node are connected to the bus.
+ * ------------------------------------------------------------------------- */
+#define CAN1_LOOPBACK_TEST 1U
+
 /* Result of a synchronous transmit request. CAN_TX_OK means a bus node
  * acknowledged the frame; a loaded mailbox alone does not mean it was sent.
  */

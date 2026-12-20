@@ -46,6 +46,17 @@ uint8_t can1_init(void)
     /* Step 3: enter initialization mode. bxCAN only allows timing changes
      * while INAK is acknowledged in MSR, so wait for that hardware handshake.
      */
+    /* ADDED (BUG FIX): clear SLEEP before requesting initialization.
+     *
+     * After reset bxCAN starts in SLEEP mode (MCR.SLEEP = 1 is the reset
+     * value). The original code only set INRQ. Initialization still worked,
+     * but when INRQ was cleared at the end of can1_init() the controller saw
+     * SLEEP still set and went back to SLEEP mode instead of normal mode.
+     * In sleep mode nothing is ever transmitted, so the first frame stayed
+     * pending -> "CAN TX timed out", then "CAN TX mailbox busy" forever,
+     * and PA12 stayed flat. Clearing SLEEP here fixes that.
+     */
+    CAN->MCR &= ~CAN_MCR_SLEEP;
     CAN->MCR |= CAN_MCR_INRQ;
     if (!wait_for_register(&CAN->MSR, CAN_MSR_INAK, 1U, CAN_INIT_TIMEOUT))
     {
@@ -69,6 +80,27 @@ uint8_t can1_init(void)
                (12U << CAN_BTR_TS1_Pos) |
                (1U << CAN_BTR_TS2_Pos);
 
+#if CAN1_LOOPBACK_TEST
+    /* ADDED: LOOPBACK TEST MODE (switch is CAN1_LOOPBACK_TEST in can.h).
+     *
+     * Problem without this: in normal mode bxCAN reads back every bit it sends
+     * on PA11 (CAN_RX). With no transceiver, PA11 is floating, so the
+     * controller either fails to initialize or aborts each frame after the
+     * first bit -> nothing useful on PA12 for the logic analyzer.
+     *
+     * LBKM (Loop Back Mode) connects TX to RX inside the chip:
+     *   - PA11 is ignored, so init succeeds without a transceiver.
+     *   - The controller acknowledges its own frame, so no ACK error.
+     *   - The full frame (ID 0x123, DLC 8, CA 4E 00 01 DE AD BE EF) is still
+     *     driven out on PA12 -> put the logic analyzer CH0 on PA12.
+     *
+     * BTR may only be written in initialization mode (we are in it here).
+     * Do NOT also set SILM (silent mode): that would hold PA12 high and the
+     * analyzer would see nothing.
+     */
+    CAN->BTR |= CAN_BTR_LBKM;
+#endif
+
     /* Step 5: configure filter bank 0 as a 32-bit identifier-mask filter.
      * A zero ID and zero mask mean "don't care" for every identifier bit, so
      * both standard and extended frames are accepted into receive FIFO0.
@@ -91,7 +123,16 @@ uint8_t can1_init(void)
     CAN->MCR |= CAN_MCR_NART;
     CAN->MCR &= ~CAN_MCR_INRQ;
 
-    return wait_for_register(&CAN->MSR, CAN_MSR_INAK, 0U, CAN_INIT_TIMEOUT);
+    if (!wait_for_register(&CAN->MSR, CAN_MSR_INAK, 0U, CAN_INIT_TIMEOUT))
+    {
+        return 0U;
+    }
+
+    /* ADDED: also confirm the controller is NOT in sleep mode (SLAK = 0).
+     * Before, checking INAK alone reported success even when bxCAN had
+     * fallen back into sleep mode, hiding the bug fixed above.
+     */
+    return wait_for_register(&CAN->MSR, CAN_MSR_SLAK, 0U, CAN_INIT_TIMEOUT);
 }
 
 can_tx_result_t can1_send(uint16_t standard_id,
@@ -145,6 +186,14 @@ can_tx_result_t can1_send(uint16_t standard_id,
      */
     if (!wait_for_register(&CAN->TSR, CAN_TSR_RQCP0, 1U, CAN_TX_WAIT_LIMIT))
     {
+        /* ADDED: abort the stuck request so mailbox 0 becomes free again.
+         * Without this, one timeout left the mailbox full forever and every
+         * later call returned CAN_TX_NO_MAILBOX ("CAN TX mailbox busy").
+         * ABRQ0 cancels the pending frame; RQCP0 is then cleared below.
+         */
+        CAN->TSR = CAN_TSR_ABRQ0;
+        (void)wait_for_register(&CAN->TSR, CAN_TSR_RQCP0, 1U, CAN_TX_WAIT_LIMIT);
+        CAN->TSR = CAN_TSR_RQCP0;
         return CAN_TX_TIMEOUT;
     }
 
