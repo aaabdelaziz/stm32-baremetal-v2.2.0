@@ -1,201 +1,229 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 520" width="1100" height="520" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="CAN FD data frame compared with classic CAN data frame" xmlns:c2pa="http://c2pa.org/manifest">
-<defs>
-<marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
-<marker id="a2" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker>
-</defs>
-<rect width="1100" height="520" fill="#ffffff"/>
-<rect x="20" y="120" width="62" height="62" fill="#e2e8f0" stroke="#ffffff" stroke-width="2"/>
-<text x="51.0" y="156.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">Bus idle</text>
-<rect x="82" y="120" width="30" height="62" fill="#94a3b8" stroke="#ffffff" stroke-width="2"/>
-<text x="97.0" y="141.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">S</text>
-<text x="97.0" y="155.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">O</text>
-<text x="97.0" y="169.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">F</text>
-<text x="97.0" y="196" text-anchor="middle" font-size="10.5" fill="#64748b">1</text>
-<rect x="112" y="120" width="110" height="62" fill="#6366f1" stroke="#ffffff" stroke-width="2"/>
-<text x="167.0" y="148.0" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">Identifier</text>
-<text x="167.0" y="163.0" text-anchor="middle" font-size="10.5" fill="#ffffff" opacity="0.9">11 bit</text>
-<text x="167.0" y="196" text-anchor="middle" font-size="10.5" fill="#64748b">11</text>
-<rect x="222" y="120" width="30" height="62" fill="#818cf8" stroke="#ffffff" stroke-width="2"/>
-<text x="237.0" y="141.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">R</text>
-<text x="237.0" y="155.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">R</text>
-<text x="237.0" y="169.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">S</text>
-<text x="237.0" y="196" text-anchor="middle" font-size="10.5" fill="#64748b">1</text>
-<rect x="252" y="120" width="30" height="62" fill="#0d9488" stroke="#ffffff" stroke-width="2"/>
-<text x="267.0" y="141.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">I</text>
-<text x="267.0" y="155.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">D</text>
-<text x="267.0" y="169.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">E</text>
-<text x="267.0" y="196" text-anchor="middle" font-size="10.5" fill="#64748b">1</text>
-<rect x="282" y="120" width="30" height="62" fill="#0d9488" stroke="#ffffff" stroke-width="2"/>
-<text x="297.0" y="141.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">F</text>
-<text x="297.0" y="155.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">D</text>
-<text x="297.0" y="169.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">F</text>
-<text x="297.0" y="196" text-anchor="middle" font-size="10.5" fill="#64748b">1</text>
-<rect x="312" y="120" width="30" height="62" fill="#14b8a6" stroke="#ffffff" stroke-width="2"/>
-<text x="327.0" y="141.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">r</text>
-<text x="327.0" y="155.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">e</text>
-<text x="327.0" y="169.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">s</text>
-<text x="327.0" y="196" text-anchor="middle" font-size="10.5" fill="#64748b">1</text>
-<rect x="342" y="120" width="30" height="62" fill="#14b8a6" stroke="#ffffff" stroke-width="2"/>
-<text x="357.0" y="141.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">B</text>
-<text x="357.0" y="155.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">R</text>
-<text x="357.0" y="169.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">S</text>
-<text x="357.0" y="196" text-anchor="middle" font-size="10.5" fill="#64748b">1</text>
-<rect x="372" y="120" width="30" height="62" fill="#14b8a6" stroke="#ffffff" stroke-width="2"/>
-<text x="387.0" y="141.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">E</text>
-<text x="387.0" y="155.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">S</text>
-<text x="387.0" y="169.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">I</text>
-<text x="387.0" y="196" text-anchor="middle" font-size="10.5" fill="#64748b">1</text>
-<rect x="402" y="120" width="62" height="62" fill="#0d9488" stroke="#ffffff" stroke-width="2"/>
-<text x="433.0" y="148.0" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">DLC</text>
-<text x="433.0" y="163.0" text-anchor="middle" font-size="10.5" fill="#ffffff" opacity="0.9">4 bit</text>
-<text x="433.0" y="196" text-anchor="middle" font-size="10.5" fill="#64748b">4</text>
-<rect x="464" y="120" width="170" height="62" fill="#f59e0b" stroke="#ffffff" stroke-width="2"/>
-<text x="549.0" y="148.0" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">Data Field</text>
-<text x="549.0" y="163.0" text-anchor="middle" font-size="10.5" fill="#ffffff" opacity="0.9">0 – 64 bytes</text>
-<text x="549.0" y="196" text-anchor="middle" font-size="10.5" fill="#64748b">0…512</text>
-<rect x="634" y="120" width="62" height="62" fill="#fb7185" stroke="#ffffff" stroke-width="2"/>
-<text x="665.0" y="148.0" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">Stuff cnt</text>
-<text x="665.0" y="163.0" text-anchor="middle" font-size="10.5" fill="#ffffff" opacity="0.9">4 bit</text>
-<text x="665.0" y="196" text-anchor="middle" font-size="10.5" fill="#64748b">4</text>
-<rect x="696" y="120" width="96" height="62" fill="#e11d48" stroke="#ffffff" stroke-width="2"/>
-<text x="744.0" y="148.0" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">CRC</text>
-<text x="744.0" y="163.0" text-anchor="middle" font-size="10.5" fill="#ffffff" opacity="0.9">17 / 21 bit</text>
-<text x="744.0" y="196" text-anchor="middle" font-size="10.5" fill="#64748b">17/21</text>
-<rect x="792" y="120" width="30" height="62" fill="#fb7185" stroke="#ffffff" stroke-width="2"/>
-<text x="807.0" y="141.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">D</text>
-<text x="807.0" y="155.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">E</text>
-<text x="807.0" y="169.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">L</text>
-<text x="807.0" y="196" text-anchor="middle" font-size="10.5" fill="#64748b">1</text>
-<rect x="822" y="120" width="30" height="62" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<text x="837.0" y="141.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">A</text>
-<text x="837.0" y="155.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">C</text>
-<text x="837.0" y="169.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">K</text>
-<text x="837.0" y="196" text-anchor="middle" font-size="10.5" fill="#64748b">1</text>
-<rect x="852" y="120" width="30" height="62" fill="#a78bfa" stroke="#ffffff" stroke-width="2"/>
-<text x="867.0" y="141.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">D</text>
-<text x="867.0" y="155.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">E</text>
-<text x="867.0" y="169.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">L</text>
-<text x="867.0" y="196" text-anchor="middle" font-size="10.5" fill="#64748b">1</text>
-<rect x="882" y="120" width="70" height="62" fill="#475569" stroke="#ffffff" stroke-width="2"/>
-<text x="917.0" y="148.0" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">EOF</text>
-<text x="917.0" y="163.0" text-anchor="middle" font-size="10.5" fill="#ffffff" opacity="0.9">7 bit</text>
-<text x="917.0" y="196" text-anchor="middle" font-size="10.5" fill="#64748b">7</text>
-<rect x="952" y="120" width="56" height="62" fill="#cbd5e1" stroke="#ffffff" stroke-width="2"/>
-<text x="980.0" y="156.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">ITM</text>
-<text x="980.0" y="196" text-anchor="middle" font-size="10.5" fill="#64748b">3</text>
-<rect x="1008" y="120" width="62" height="62" fill="#e2e8f0" stroke="#ffffff" stroke-width="2"/>
-<text x="1039.0" y="156.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">Bus idle</text>
-<rect x="20" y="330" width="62" height="62" fill="#e2e8f0" stroke="#ffffff" stroke-width="2"/>
-<text x="51.0" y="366.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">Bus idle</text>
-<rect x="82" y="330" width="30" height="62" fill="#94a3b8" stroke="#ffffff" stroke-width="2"/>
-<text x="97.0" y="351.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">S</text>
-<text x="97.0" y="365.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">O</text>
-<text x="97.0" y="379.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">F</text>
-<text x="97.0" y="406" text-anchor="middle" font-size="10.5" fill="#64748b">1</text>
-<rect x="112" y="330" width="110" height="62" fill="#6366f1" stroke="#ffffff" stroke-width="2"/>
-<text x="167.0" y="358.0" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">Identifier</text>
-<text x="167.0" y="373.0" text-anchor="middle" font-size="10.5" fill="#ffffff" opacity="0.9">11 bit</text>
-<text x="167.0" y="406" text-anchor="middle" font-size="10.5" fill="#64748b">11</text>
-<rect x="222" y="330" width="30" height="62" fill="#818cf8" stroke="#ffffff" stroke-width="2"/>
-<text x="237.0" y="351.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">R</text>
-<text x="237.0" y="365.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">T</text>
-<text x="237.0" y="379.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">R</text>
-<text x="237.0" y="406" text-anchor="middle" font-size="10.5" fill="#64748b">1</text>
-<rect x="252" y="330" width="30" height="62" fill="#0d9488" stroke="#ffffff" stroke-width="2"/>
-<text x="267.0" y="351.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">I</text>
-<text x="267.0" y="365.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">D</text>
-<text x="267.0" y="379.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">E</text>
-<text x="267.0" y="406" text-anchor="middle" font-size="10.5" fill="#64748b">1</text>
-<rect x="282" y="330" width="30" height="62" fill="#14b8a6" stroke="#ffffff" stroke-width="2"/>
-<text x="297.0" y="358.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">r</text>
-<text x="297.0" y="372.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">0</text>
-<text x="297.0" y="406" text-anchor="middle" font-size="10.5" fill="#64748b">1</text>
-<rect x="312" y="330" width="62" height="62" fill="#0d9488" stroke="#ffffff" stroke-width="2"/>
-<text x="343.0" y="358.0" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">DLC</text>
-<text x="343.0" y="373.0" text-anchor="middle" font-size="10.5" fill="#ffffff" opacity="0.9">4 bit</text>
-<text x="343.0" y="406" text-anchor="middle" font-size="10.5" fill="#64748b">4</text>
-<rect x="374" y="330" width="150" height="62" fill="#f59e0b" stroke="#ffffff" stroke-width="2"/>
-<text x="449.0" y="358.0" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">Data Field</text>
-<text x="449.0" y="373.0" text-anchor="middle" font-size="10.5" fill="#ffffff" opacity="0.9">0 – 8 bytes</text>
-<text x="449.0" y="406" text-anchor="middle" font-size="10.5" fill="#64748b">0…64</text>
-<rect x="524" y="330" width="110" height="62" fill="#e11d48" stroke="#ffffff" stroke-width="2"/>
-<text x="579.0" y="358.0" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">CRC</text>
-<text x="579.0" y="373.0" text-anchor="middle" font-size="10.5" fill="#ffffff" opacity="0.9">15 bit</text>
-<text x="579.0" y="406" text-anchor="middle" font-size="10.5" fill="#64748b">15</text>
-<rect x="634" y="330" width="30" height="62" fill="#fb7185" stroke="#ffffff" stroke-width="2"/>
-<text x="649.0" y="351.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">D</text>
-<text x="649.0" y="365.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">E</text>
-<text x="649.0" y="379.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">L</text>
-<text x="649.0" y="406" text-anchor="middle" font-size="10.5" fill="#64748b">1</text>
-<rect x="664" y="330" width="30" height="62" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<text x="679.0" y="351.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">A</text>
-<text x="679.0" y="365.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">C</text>
-<text x="679.0" y="379.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">K</text>
-<text x="679.0" y="406" text-anchor="middle" font-size="10.5" fill="#64748b">1</text>
-<rect x="694" y="330" width="30" height="62" fill="#a78bfa" stroke="#ffffff" stroke-width="2"/>
-<text x="709.0" y="351.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">D</text>
-<text x="709.0" y="365.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">E</text>
-<text x="709.0" y="379.0" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">L</text>
-<text x="709.0" y="406" text-anchor="middle" font-size="10.5" fill="#64748b">1</text>
-<rect x="724" y="330" width="70" height="62" fill="#475569" stroke="#ffffff" stroke-width="2"/>
-<text x="759.0" y="358.0" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">EOF</text>
-<text x="759.0" y="373.0" text-anchor="middle" font-size="10.5" fill="#ffffff" opacity="0.9">7 bit</text>
-<text x="759.0" y="406" text-anchor="middle" font-size="10.5" fill="#64748b">7</text>
-<rect x="794" y="330" width="56" height="62" fill="#cbd5e1" stroke="#ffffff" stroke-width="2"/>
-<text x="822.0" y="366.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">ITM</text>
-<text x="822.0" y="406" text-anchor="middle" font-size="10.5" fill="#64748b">3</text>
-<rect x="850" y="330" width="62" height="62" fill="#e2e8f0" stroke="#ffffff" stroke-width="2"/>
-<text x="881.0" y="366.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">Bus idle</text>
-<line x1="112" y1="106" x2="252" y2="106" stroke="#334155" stroke-width="1.3" marker-start="url(#a)" marker-end="url(#a)"/>
-<line x1="112" y1="100" x2="112" y2="112" stroke="#334155"/><line x1="252" y1="100" x2="252" y2="112" stroke="#334155"/>
-<text x="182.0" y="98" text-anchor="middle" font-size="12.5" font-weight="600" fill="#334155">Arbitration Field</text>
-<line x1="252" y1="106" x2="464" y2="106" stroke="#334155" stroke-width="1.3" marker-start="url(#a)" marker-end="url(#a)"/>
-<line x1="252" y1="100" x2="252" y2="112" stroke="#334155"/><line x1="464" y1="100" x2="464" y2="112" stroke="#334155"/>
-<text x="358.0" y="98" text-anchor="middle" font-size="12.5" font-weight="600" fill="#334155">Control Field</text>
-<line x1="464" y1="106" x2="634" y2="106" stroke="#334155" stroke-width="1.3" marker-start="url(#a)" marker-end="url(#a)"/>
-<line x1="464" y1="100" x2="464" y2="112" stroke="#334155"/><line x1="634" y1="100" x2="634" y2="112" stroke="#334155"/>
-<text x="549.0" y="98" text-anchor="middle" font-size="12.5" font-weight="600" fill="#334155">Data Field</text>
-<line x1="634" y1="106" x2="822" y2="106" stroke="#334155" stroke-width="1.3" marker-start="url(#a)" marker-end="url(#a)"/>
-<line x1="634" y1="100" x2="634" y2="112" stroke="#334155"/><line x1="822" y1="100" x2="822" y2="112" stroke="#334155"/>
-<text x="728.0" y="98" text-anchor="middle" font-size="12.5" font-weight="600" fill="#334155">CRC Field</text>
-<line x1="822" y1="106" x2="882" y2="106" stroke="#334155" stroke-width="1.3" marker-start="url(#a)" marker-end="url(#a)"/>
-<line x1="822" y1="100" x2="822" y2="112" stroke="#334155"/><line x1="882" y1="100" x2="882" y2="112" stroke="#334155"/>
-<text x="852.0" y="98" text-anchor="middle" font-size="12.5" font-weight="600" fill="#334155">ACK Field</text>
-<line x1="82" y1="66" x2="1008" y2="66" stroke="#334155" stroke-width="1.3" marker-start="url(#a)" marker-end="url(#a)"/>
-<line x1="82" y1="60" x2="82" y2="72" stroke="#334155"/><line x1="1008" y1="60" x2="1008" y2="72" stroke="#334155"/>
-<text x="545.0" y="58" text-anchor="middle" font-size="12.5" font-weight="600" fill="#334155">CAN FD data frame (base format, 11-bit ID)</text>
-<line x1="372" y1="228" x2="822" y2="228" stroke="#b45309" stroke-width="1.3" marker-start="url(#a2)" marker-end="url(#a2)"/>
-<text x="597.0" y="222" text-anchor="middle" font-size="12" font-weight="600" fill="#b45309">data phase: optional higher bit rate when BRS = 1 (e.g. 2–5 Mbit/s)</text>
-<text x="227.0" y="222" text-anchor="middle" font-size="12" fill="#64748b">arbitration phase: nominal bit rate</text>
-<text x="915.0" y="222" text-anchor="middle" font-size="12" fill="#64748b">nominal bit rate</text>
-<line x1="112" y1="436" x2="252" y2="436" stroke="#334155" stroke-width="1.3" marker-start="url(#a)" marker-end="url(#a)"/>
-<line x1="112" y1="430" x2="112" y2="442" stroke="#334155"/><line x1="252" y1="430" x2="252" y2="442" stroke="#334155"/>
-<text x="182.0" y="428" text-anchor="middle" font-size="12.5" font-weight="600" fill="#334155">Arbitration Field</text>
-<line x1="252" y1="436" x2="374" y2="436" stroke="#334155" stroke-width="1.3" marker-start="url(#a)" marker-end="url(#a)"/>
-<line x1="252" y1="430" x2="252" y2="442" stroke="#334155"/><line x1="374" y1="430" x2="374" y2="442" stroke="#334155"/>
-<text x="313.0" y="428" text-anchor="middle" font-size="12.5" font-weight="600" fill="#334155">Control Field</text>
-<line x1="374" y1="436" x2="524" y2="436" stroke="#334155" stroke-width="1.3" marker-start="url(#a)" marker-end="url(#a)"/>
-<line x1="374" y1="430" x2="374" y2="442" stroke="#334155"/><line x1="524" y1="430" x2="524" y2="442" stroke="#334155"/>
-<text x="449.0" y="428" text-anchor="middle" font-size="12.5" font-weight="600" fill="#334155">Data Field</text>
-<line x1="524" y1="436" x2="664" y2="436" stroke="#334155" stroke-width="1.3" marker-start="url(#a)" marker-end="url(#a)"/>
-<line x1="524" y1="430" x2="524" y2="442" stroke="#334155"/><line x1="664" y1="430" x2="664" y2="442" stroke="#334155"/>
-<text x="594.0" y="428" text-anchor="middle" font-size="12.5" font-weight="600" fill="#334155">CRC Field</text>
-<line x1="664" y1="436" x2="724" y2="436" stroke="#334155" stroke-width="1.3" marker-start="url(#a)" marker-end="url(#a)"/>
-<line x1="664" y1="430" x2="664" y2="442" stroke="#334155"/><line x1="724" y1="430" x2="724" y2="442" stroke="#334155"/>
-<text x="694.0" y="428" text-anchor="middle" font-size="12.5" font-weight="600" fill="#334155">ACK Field</text>
-<line x1="82" y1="476" x2="850" y2="476" stroke="#334155" stroke-width="1.3" marker-start="url(#a)" marker-end="url(#a)"/>
-<line x1="82" y1="470" x2="82" y2="482" stroke="#334155"/><line x1="850" y1="470" x2="850" y2="482" stroke="#334155"/>
-<text x="466.0" y="468" text-anchor="middle" font-size="12.5" font-weight="600" fill="#334155">Classic CAN 2.0A data frame (11-bit ID) — used by this project (bxCAN)</text>
-<line x1="82" y1="232" x2="82" y2="324" stroke="#94a3b8" stroke-width="1" stroke-dasharray="5,4"/>
-<line x1="112" y1="232" x2="112" y2="324" stroke="#94a3b8" stroke-width="1" stroke-dasharray="5,4"/>
-<line x1="222" y1="232" x2="222" y2="324" stroke="#94a3b8" stroke-width="1" stroke-dasharray="5,4"/>
-<line x1="252" y1="232" x2="252" y2="324" stroke="#94a3b8" stroke-width="1" stroke-dasharray="5,4"/>
-<line x1="464" y1="232" x2="374" y2="324" stroke="#94a3b8" stroke-width="1" stroke-dasharray="5,4"/>
-<line x1="634" y1="232" x2="524" y2="324" stroke="#94a3b8" stroke-width="1" stroke-dasharray="5,4"/>
-<line x1="792" y1="232" x2="634" y2="324" stroke="#94a3b8" stroke-width="1" stroke-dasharray="5,4"/>
-<line x1="822" y1="232" x2="664" y2="324" stroke="#94a3b8" stroke-width="1" stroke-dasharray="5,4"/>
-<line x1="852" y1="232" x2="694" y2="324" stroke="#94a3b8" stroke-width="1" stroke-dasharray="5,4"/>
-<line x1="882" y1="232" x2="724" y2="324" stroke="#94a3b8" stroke-width="1" stroke-dasharray="5,4"/>
-<line x1="952" y1="232" x2="794" y2="324" stroke="#94a3b8" stroke-width="1" stroke-dasharray="5,4"/>
-<line x1="1008" y1="232" x2="850" y2="324" stroke="#94a3b8" stroke-width="1" stroke-dasharray="5,4"/>
-<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpmNjBjM2VkNS1iMzdlLTQ4ZWUtYmQxYy02ZmIzMGJkNTMwMDQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaNWQrc+738i5Gq79X8A4lowAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDozZDI0OWNhNC01MmNmLTQyZDYtYWI0MC1lYTg3MDlkMTIzMGFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNokN5nAKZZWsk1m0HBU+1DBAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggWW2mv3W+rreOxk6ElqLQ5T+PzPDzY+jfUyqmBZdygXWkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaLSmsP43RGS1fGgedoCmIMMAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYICoNW7PvPAFuCNFUIuuWeSpsCGG5E2mflTvizDFLhdm9ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GVGgZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmY2MGMzZWQ1LWIzN2UtNDhlZS1iZDFjLTZmYjMwYmQ1MzAwNC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjNhNWJiMmM4LTNlOTQtNDFjZC04ZDMyLWJjYjliM2NhOGM0M3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBZbaa/db6ut47GToSWotDlP4/M8PNj6N9TKqYFl3KBdaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggIvXCgdrFaB3D+wEVB5PfBUeR/RS/RDfWEEK2XREVMA6iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggU4xT2YAKGkf2FIIzBVwyB7RwqzaH9zbA7WiVDERL+1t0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQDIoNGCOjvxN3gbJbbDILiCH9yZ+urfPKu0fx3rsXoLCQ2pYTvdorJGEFMXv5PlDOeZP40JkbmPL5HdPp/U8qRo=</c2pa:manifest></metadata></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 877" width="1300" height="877" font-family="Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#555"/></marker></defs>
+<rect width="1300" height="877" fill="#ffffff"/>
+<rect x="60" y="190" width="60" height="70" fill="#7cc6e6" stroke="#222" stroke-width="1.5"/>
+<text x="90.0" y="222.2" font-size="15" fill="#111" text-anchor="middle" font-weight="bold">Bus</text>
+<text x="90.0" y="238.2" font-size="15" fill="#111" text-anchor="middle" font-weight="bold">idle</text>
+<rect x="120" y="190" width="34" height="70" fill="#a9a9a9" stroke="#222" stroke-width="1.5"/>
+<text x="137.0" y="215.6" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">S</text>
+<text x="137.0" y="229.6" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">O</text>
+<text x="137.0" y="243.6" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">F</text>
+<text x="137.0" y="276.0" font-size="11" fill="#555" text-anchor="middle" font-weight="normal">1</text>
+<rect x="154" y="190" width="120" height="70" fill="#8cc152" stroke="#222" stroke-width="1.5"/>
+<text x="214.0" y="230.2" font-size="15" fill="#111" text-anchor="middle" font-weight="bold">Identifier</text>
+<text x="214.0" y="276.0" font-size="11" fill="#555" text-anchor="middle" font-weight="normal">11</text>
+<rect x="274" y="190" width="34" height="70" fill="#a8d672" stroke="#222" stroke-width="1.5"/>
+<text x="291.0" y="215.6" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">R</text>
+<text x="291.0" y="229.6" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">R</text>
+<text x="291.0" y="243.6" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">S</text>
+<text x="291.0" y="276.0" font-size="11" fill="#555" text-anchor="middle" font-weight="normal">1</text>
+<rect x="308" y="190" width="34" height="70" fill="#3fa34d" stroke="#222" stroke-width="1.5"/>
+<text x="325.0" y="215.6" font-size="13" fill="#fff" text-anchor="middle" font-weight="normal">I</text>
+<text x="325.0" y="229.6" font-size="13" fill="#fff" text-anchor="middle" font-weight="normal">D</text>
+<text x="325.0" y="243.6" font-size="13" fill="#fff" text-anchor="middle" font-weight="normal">E</text>
+<text x="325.0" y="276.0" font-size="11" fill="#555" text-anchor="middle" font-weight="normal">1</text>
+<rect x="342" y="190" width="34" height="70" fill="#3fa34d" stroke="#222" stroke-width="1.5"/>
+<text x="359.0" y="215.6" font-size="13" fill="#fff" text-anchor="middle" font-weight="normal">F</text>
+<text x="359.0" y="229.6" font-size="13" fill="#fff" text-anchor="middle" font-weight="normal">D</text>
+<text x="359.0" y="243.6" font-size="13" fill="#fff" text-anchor="middle" font-weight="normal">F</text>
+<text x="359.0" y="276.0" font-size="11" fill="#555" text-anchor="middle" font-weight="normal">1</text>
+<rect x="376" y="190" width="34" height="70" fill="#3fa34d" stroke="#222" stroke-width="1.5"/>
+<text x="393.0" y="230.2" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">r</text>
+<text x="393.0" y="276.0" font-size="11" fill="#555" text-anchor="middle" font-weight="normal">1</text>
+<rect x="410" y="190" width="34" height="70" fill="#3fa34d" stroke="#222" stroke-width="1.5"/>
+<text x="427.0" y="215.6" font-size="13" fill="#fff" text-anchor="middle" font-weight="normal">B</text>
+<text x="427.0" y="229.6" font-size="13" fill="#fff" text-anchor="middle" font-weight="normal">R</text>
+<text x="427.0" y="243.6" font-size="13" fill="#fff" text-anchor="middle" font-weight="normal">S</text>
+<text x="427.0" y="276.0" font-size="11" fill="#555" text-anchor="middle" font-weight="normal">1</text>
+<rect x="444" y="190" width="34" height="70" fill="#3fa34d" stroke="#222" stroke-width="1.5"/>
+<text x="461.0" y="215.6" font-size="13" fill="#fff" text-anchor="middle" font-weight="normal">E</text>
+<text x="461.0" y="229.6" font-size="13" fill="#fff" text-anchor="middle" font-weight="normal">S</text>
+<text x="461.0" y="243.6" font-size="13" fill="#fff" text-anchor="middle" font-weight="normal">I</text>
+<text x="461.0" y="276.0" font-size="11" fill="#555" text-anchor="middle" font-weight="normal">1</text>
+<rect x="478" y="190" width="84" height="70" fill="#3fa34d" stroke="#222" stroke-width="1.5"/>
+<text x="520.0" y="230.2" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">DLC</text>
+<text x="520.0" y="276.0" font-size="11" fill="#555" text-anchor="middle" font-weight="normal">4</text>
+<rect x="562" y="190" width="170" height="70" fill="#2f7fd1" stroke="#222" stroke-width="1.5"/>
+<text x="647.0" y="230.2" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">Data Field</text>
+<text x="647.0" y="276.0" font-size="11" fill="#555" text-anchor="middle" font-weight="normal">0–64 bytes</text>
+<rect x="732" y="190" width="76" height="70" fill="#c0392b" stroke="#222" stroke-width="1.5"/>
+<text x="770.0" y="222.2" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">Stuff</text>
+<text x="770.0" y="238.2" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">Count</text>
+<text x="770.0" y="276.0" font-size="11" fill="#555" text-anchor="middle" font-weight="normal">4</text>
+<rect x="808" y="190" width="120" height="70" fill="#c0392b" stroke="#222" stroke-width="1.5"/>
+<text x="868.0" y="222.2" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">CRC</text>
+<text x="868.0" y="238.2" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">Sequence</text>
+<text x="868.0" y="276.0" font-size="11" fill="#555" text-anchor="middle" font-weight="normal">17 / 21</text>
+<rect x="928" y="190" width="34" height="70" fill="#9b2335" stroke="#222" stroke-width="1.5"/>
+<text x="945.0" y="215.6" font-size="13" fill="#fff" text-anchor="middle" font-weight="normal">D</text>
+<text x="945.0" y="229.6" font-size="13" fill="#fff" text-anchor="middle" font-weight="normal">E</text>
+<text x="945.0" y="243.6" font-size="13" fill="#fff" text-anchor="middle" font-weight="normal">L</text>
+<text x="945.0" y="276.0" font-size="11" fill="#555" text-anchor="middle" font-weight="normal">1</text>
+<rect x="962" y="190" width="34" height="70" fill="#f5b82e" stroke="#222" stroke-width="1.5"/>
+<text x="979.0" y="215.6" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">A</text>
+<text x="979.0" y="229.6" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">C</text>
+<text x="979.0" y="243.6" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">K</text>
+<text x="979.0" y="276.0" font-size="11" fill="#555" text-anchor="middle" font-weight="normal">1</text>
+<rect x="996" y="190" width="34" height="70" fill="#f7cb57" stroke="#222" stroke-width="1.5"/>
+<text x="1013.0" y="215.6" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">D</text>
+<text x="1013.0" y="229.6" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">E</text>
+<text x="1013.0" y="243.6" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">L</text>
+<text x="1013.0" y="276.0" font-size="11" fill="#555" text-anchor="middle" font-weight="normal">1</text>
+<rect x="1030" y="190" width="84" height="70" fill="#e67e22" stroke="#222" stroke-width="1.5"/>
+<text x="1072.0" y="230.2" font-size="15" fill="#111" text-anchor="middle" font-weight="bold">EOF</text>
+<text x="1072.0" y="276.0" font-size="11" fill="#555" text-anchor="middle" font-weight="normal">7</text>
+<rect x="1114" y="190" width="64" height="70" fill="#d5d8dc" stroke="#222" stroke-width="1.5"/>
+<text x="1146.0" y="230.2" font-size="15" fill="#111" text-anchor="middle" font-weight="bold">ITM</text>
+<text x="1146.0" y="276.0" font-size="11" fill="#555" text-anchor="middle" font-weight="normal">3</text>
+<rect x="1178" y="190" width="60" height="70" fill="#7cc6e6" stroke="#222" stroke-width="1.5"/>
+<text x="1208.0" y="222.2" font-size="15" fill="#111" text-anchor="middle" font-weight="bold">Bus</text>
+<text x="1208.0" y="238.2" font-size="15" fill="#111" text-anchor="middle" font-weight="bold">idle</text>
+<line x1="60" y1="190" x2="1238" y2="190" stroke="#111" stroke-width="3"/>
+<line x1="60" y1="260" x2="1238" y2="260" stroke="#111" stroke-width="3"/>
+<rect x="60" y="500" width="60" height="70" fill="#7cc6e6" stroke="#222" stroke-width="1.5"/>
+<text x="90.0" y="532.2" font-size="15" fill="#111" text-anchor="middle" font-weight="bold">Bus</text>
+<text x="90.0" y="548.2" font-size="15" fill="#111" text-anchor="middle" font-weight="bold">idle</text>
+<rect x="120" y="500" width="34" height="70" fill="#a9a9a9" stroke="#222" stroke-width="1.5"/>
+<text x="137.0" y="525.5" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">S</text>
+<text x="137.0" y="539.5" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">O</text>
+<text x="137.0" y="553.5" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">F</text>
+<text x="137.0" y="586.0" font-size="11" fill="#555" text-anchor="middle" font-weight="normal">1</text>
+<rect x="154" y="500" width="120" height="70" fill="#8cc152" stroke="#222" stroke-width="1.5"/>
+<text x="214.0" y="540.2" font-size="15" fill="#111" text-anchor="middle" font-weight="bold">Identifier</text>
+<text x="214.0" y="586.0" font-size="11" fill="#555" text-anchor="middle" font-weight="normal">11</text>
+<rect x="274" y="500" width="34" height="70" fill="#a8d672" stroke="#222" stroke-width="1.5"/>
+<text x="291.0" y="525.5" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">R</text>
+<text x="291.0" y="539.5" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">T</text>
+<text x="291.0" y="553.5" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">R</text>
+<text x="291.0" y="586.0" font-size="11" fill="#555" text-anchor="middle" font-weight="normal">1</text>
+<rect x="308" y="500" width="34" height="70" fill="#3fa34d" stroke="#222" stroke-width="1.5"/>
+<text x="325.0" y="525.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="normal">I</text>
+<text x="325.0" y="539.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="normal">D</text>
+<text x="325.0" y="553.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="normal">E</text>
+<text x="325.0" y="586.0" font-size="11" fill="#555" text-anchor="middle" font-weight="normal">1</text>
+<rect x="342" y="500" width="34" height="70" fill="#3fa34d" stroke="#222" stroke-width="1.5"/>
+<text x="359.0" y="540.2" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">r0</text>
+<text x="359.0" y="586.0" font-size="11" fill="#555" text-anchor="middle" font-weight="normal">1</text>
+<rect x="376" y="500" width="84" height="70" fill="#3fa34d" stroke="#222" stroke-width="1.5"/>
+<text x="418.0" y="540.2" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">DLC</text>
+<text x="418.0" y="586.0" font-size="11" fill="#555" text-anchor="middle" font-weight="normal">4</text>
+<rect x="460" y="500" width="170" height="70" fill="#2f7fd1" stroke="#222" stroke-width="1.5"/>
+<text x="545.0" y="540.2" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">Data Field</text>
+<text x="545.0" y="586.0" font-size="11" fill="#555" text-anchor="middle" font-weight="normal">0–8 bytes</text>
+<rect x="630" y="500" width="120" height="70" fill="#c0392b" stroke="#222" stroke-width="1.5"/>
+<text x="690.0" y="532.2" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">CRC</text>
+<text x="690.0" y="548.2" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">Sequence</text>
+<text x="690.0" y="586.0" font-size="11" fill="#555" text-anchor="middle" font-weight="normal">15</text>
+<rect x="750" y="500" width="34" height="70" fill="#9b2335" stroke="#222" stroke-width="1.5"/>
+<text x="767.0" y="525.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="normal">D</text>
+<text x="767.0" y="539.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="normal">E</text>
+<text x="767.0" y="553.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="normal">L</text>
+<text x="767.0" y="586.0" font-size="11" fill="#555" text-anchor="middle" font-weight="normal">1</text>
+<rect x="784" y="500" width="34" height="70" fill="#f5b82e" stroke="#222" stroke-width="1.5"/>
+<text x="801.0" y="525.5" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">A</text>
+<text x="801.0" y="539.5" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">C</text>
+<text x="801.0" y="553.5" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">K</text>
+<text x="801.0" y="586.0" font-size="11" fill="#555" text-anchor="middle" font-weight="normal">1</text>
+<rect x="818" y="500" width="34" height="70" fill="#f7cb57" stroke="#222" stroke-width="1.5"/>
+<text x="835.0" y="525.5" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">D</text>
+<text x="835.0" y="539.5" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">E</text>
+<text x="835.0" y="553.5" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">L</text>
+<text x="835.0" y="586.0" font-size="11" fill="#555" text-anchor="middle" font-weight="normal">1</text>
+<rect x="852" y="500" width="84" height="70" fill="#e67e22" stroke="#222" stroke-width="1.5"/>
+<text x="894.0" y="540.2" font-size="15" fill="#111" text-anchor="middle" font-weight="bold">EOF</text>
+<text x="894.0" y="586.0" font-size="11" fill="#555" text-anchor="middle" font-weight="normal">7</text>
+<rect x="936" y="500" width="64" height="70" fill="#d5d8dc" stroke="#222" stroke-width="1.5"/>
+<text x="968.0" y="540.2" font-size="15" fill="#111" text-anchor="middle" font-weight="bold">ITM</text>
+<text x="968.0" y="586.0" font-size="11" fill="#555" text-anchor="middle" font-weight="normal">3</text>
+<rect x="1000" y="500" width="60" height="70" fill="#7cc6e6" stroke="#222" stroke-width="1.5"/>
+<text x="1030.0" y="532.2" font-size="15" fill="#111" text-anchor="middle" font-weight="bold">Bus</text>
+<text x="1030.0" y="548.2" font-size="15" fill="#111" text-anchor="middle" font-weight="bold">idle</text>
+<line x1="60" y1="500" x2="1060" y2="500" stroke="#111" stroke-width="3"/>
+<line x1="60" y1="570" x2="1060" y2="570" stroke="#111" stroke-width="3"/>
+<line x1="120" y1="60" x2="1178" y2="60" stroke="#555" stroke-width="1.2" marker-start="url(#a)" marker-end="url(#a)"/>
+<line x1="120" y1="53" x2="120" y2="67" stroke="#555"/><line x1="1178" y1="53" x2="1178" y2="67" stroke="#555"/>
+<rect x="457.2" y="47.2" width="383.6" height="22.4" fill="#fff"/>
+<text x="649.0" y="65.6" font-size="16" fill="#222" text-anchor="middle" font-weight="bold">CAN FD data frame (base format, 11-bit ID)</text>
+<line x1="154" y1="120" x2="308" y2="120" stroke="#555" stroke-width="1.2" marker-start="url(#a)" marker-end="url(#a)"/>
+<line x1="154" y1="113" x2="154" y2="127" stroke="#555"/><line x1="308" y1="113" x2="308" y2="127" stroke="#555"/>
+<rect x="178.625" y="108.0" width="104.75000000000001" height="21.0" fill="#fff"/>
+<text x="231.0" y="125.2" font-size="15" fill="#222" text-anchor="middle" font-weight="normal">Arbitration</text>
+<line x1="308" y1="120" x2="562" y2="120" stroke="#555" stroke-width="1.2" marker-start="url(#a)" marker-end="url(#a)"/>
+<line x1="308" y1="113" x2="308" y2="127" stroke="#555"/><line x1="562" y1="113" x2="562" y2="127" stroke="#555"/>
+<rect x="374.375" y="108.0" width="121.25000000000001" height="21.0" fill="#fff"/>
+<text x="435.0" y="125.2" font-size="15" fill="#222" text-anchor="middle" font-weight="normal">Control Field</text>
+<line x1="562" y1="120" x2="732" y2="120" stroke="#555" stroke-width="1.2" marker-start="url(#a)" marker-end="url(#a)"/>
+<line x1="562" y1="113" x2="562" y2="127" stroke="#555"/><line x1="732" y1="113" x2="732" y2="127" stroke="#555"/>
+<rect x="623.5" y="108.0" width="47.0" height="21.0" fill="#fff"/>
+<text x="647.0" y="125.2" font-size="15" fill="#222" text-anchor="middle" font-weight="normal">Data</text>
+<line x1="732" y1="120" x2="962" y2="120" stroke="#555" stroke-width="1.2" marker-start="url(#a)" marker-end="url(#a)"/>
+<line x1="732" y1="113" x2="732" y2="127" stroke="#555"/><line x1="962" y1="113" x2="962" y2="127" stroke="#555"/>
+<rect x="802.875" y="108.0" width="88.25" height="21.0" fill="#fff"/>
+<text x="847.0" y="125.2" font-size="15" fill="#222" text-anchor="middle" font-weight="normal">CRC Field</text>
+<line x1="962" y1="120" x2="1030" y2="120" stroke="#555" stroke-width="1.2" marker-start="url(#a)" marker-end="url(#a)"/>
+<line x1="962" y1="113" x2="962" y2="127" stroke="#555"/><line x1="1030" y1="113" x2="1030" y2="127" stroke="#555"/>
+<rect x="976.625" y="108.0" width="38.75" height="21.0" fill="#fff"/>
+<text x="996.0" y="125.2" font-size="15" fill="#222" text-anchor="middle" font-weight="normal">ACK</text>
+<rect x="120" y="300" width="307.0" height="22" fill="#eef2f7" stroke="#666" stroke-width="0.8"/>
+<text x="273.5" y="315.5" font-size="11.5" fill="#222" text-anchor="middle" font-weight="normal">arbitration phase – nominal bit rate</text>
+<rect x="427.0" y="300" width="518.0" height="22" fill="#fde9d9" stroke="#666" stroke-width="0.8"/>
+<text x="686.0" y="315.5" font-size="11.5" fill="#222" text-anchor="middle" font-weight="normal">data phase – up to 8× faster when BRS = 1</text>
+<rect x="945.0" y="300" width="233.0" height="22" fill="#eef2f7" stroke="#666" stroke-width="0.8"/>
+<text x="1061.5" y="315.5" font-size="11.5" fill="#222" text-anchor="middle" font-weight="normal">nominal bit rate</text>
+<text x="120.0" y="292.0" font-size="11.5" fill="#555" text-anchor="start" font-weight="normal" font-style="italic">CAN FD bit-rate switching:</text>
+<path d="M120 282 L120 278 L120 472 L120 500" fill="none" stroke="#999" stroke-width="1.1" stroke-dasharray="5,4"/>
+<path d="M154 282 L154 278 L154 472 L154 500" fill="none" stroke="#999" stroke-width="1.1" stroke-dasharray="5,4"/>
+<path d="M274 282 L274 278 L274 472 L274 500" fill="none" stroke="#999" stroke-width="1.1" stroke-dasharray="5,4"/>
+<path d="M308 282 L308 278 L308 472 L308 500" fill="none" stroke="#999" stroke-width="1.1" stroke-dasharray="5,4"/>
+<path d="M562 282 L562 278 L460 472 L460 500" fill="none" stroke="#999" stroke-width="1.1" stroke-dasharray="5,4"/>
+<path d="M732 282 L732 278 L630 472 L630 500" fill="none" stroke="#999" stroke-width="1.1" stroke-dasharray="5,4"/>
+<path d="M928 282 L928 278 L750 472 L750 500" fill="none" stroke="#999" stroke-width="1.1" stroke-dasharray="5,4"/>
+<path d="M962 282 L962 278 L784 472 L784 500" fill="none" stroke="#999" stroke-width="1.1" stroke-dasharray="5,4"/>
+<path d="M1030 282 L1030 278 L852 472 L852 500" fill="none" stroke="#999" stroke-width="1.1" stroke-dasharray="5,4"/>
+<path d="M1114 282 L1114 278 L936 472 L936 500" fill="none" stroke="#999" stroke-width="1.1" stroke-dasharray="5,4"/>
+<path d="M1178 282 L1178 278 L1000 472 L1000 500" fill="none" stroke="#999" stroke-width="1.1" stroke-dasharray="5,4"/>
+<line x1="154" y1="614" x2="308" y2="614" stroke="#555" stroke-width="1.2" marker-start="url(#a)" marker-end="url(#a)"/>
+<line x1="154" y1="607" x2="154" y2="621" stroke="#555"/><line x1="308" y1="607" x2="308" y2="621" stroke="#555"/>
+<rect x="178.625" y="602.0" width="104.75000000000001" height="21.0" fill="#fff"/>
+<text x="231.0" y="619.2" font-size="15" fill="#222" text-anchor="middle" font-weight="normal">Arbitration</text>
+<line x1="308" y1="614" x2="460" y2="614" stroke="#555" stroke-width="1.2" marker-start="url(#a)" marker-end="url(#a)"/>
+<line x1="308" y1="607" x2="308" y2="621" stroke="#555"/><line x1="460" y1="607" x2="460" y2="621" stroke="#555"/>
+<rect x="348.125" y="602.0" width="71.75" height="21.0" fill="#fff"/>
+<text x="384.0" y="619.2" font-size="15" fill="#222" text-anchor="middle" font-weight="normal">Control</text>
+<line x1="460" y1="614" x2="630" y2="614" stroke="#555" stroke-width="1.2" marker-start="url(#a)" marker-end="url(#a)"/>
+<line x1="460" y1="607" x2="460" y2="621" stroke="#555"/><line x1="630" y1="607" x2="630" y2="621" stroke="#555"/>
+<rect x="521.5" y="602.0" width="47.0" height="21.0" fill="#fff"/>
+<text x="545.0" y="619.2" font-size="15" fill="#222" text-anchor="middle" font-weight="normal">Data</text>
+<line x1="630" y1="614" x2="784" y2="614" stroke="#555" stroke-width="1.2" marker-start="url(#a)" marker-end="url(#a)"/>
+<line x1="630" y1="607" x2="630" y2="621" stroke="#555"/><line x1="784" y1="607" x2="784" y2="621" stroke="#555"/>
+<rect x="662.875" y="602.0" width="88.25" height="21.0" fill="#fff"/>
+<text x="707.0" y="619.2" font-size="15" fill="#222" text-anchor="middle" font-weight="normal">CRC Field</text>
+<line x1="784" y1="614" x2="852" y2="614" stroke="#555" stroke-width="1.2" marker-start="url(#a)" marker-end="url(#a)"/>
+<line x1="784" y1="607" x2="784" y2="621" stroke="#555"/><line x1="852" y1="607" x2="852" y2="621" stroke="#555"/>
+<rect x="798.625" y="602.0" width="38.75" height="21.0" fill="#fff"/>
+<text x="818.0" y="619.2" font-size="15" fill="#222" text-anchor="middle" font-weight="normal">ACK</text>
+<text x="60.0" y="650.0" font-size="12.5" fill="#1f4e8c" text-anchor="start" font-weight="bold">This project (9-CAN):</text>
+<text x="137.0" y="672.0" font-size="11.5" fill="#1f4e8c" text-anchor="middle" font-weight="normal">0</text>
+<text x="214.0" y="672.0" font-size="11.5" fill="#1f4e8c" text-anchor="middle" font-weight="bold">0x123</text>
+<text x="291.0" y="672.0" font-size="11.5" fill="#1f4e8c" text-anchor="middle" font-weight="normal">0</text>
+<text x="325.0" y="672.0" font-size="11.5" fill="#1f4e8c" text-anchor="middle" font-weight="normal">0</text>
+<text x="359.0" y="672.0" font-size="11.5" fill="#1f4e8c" text-anchor="middle" font-weight="normal">0</text>
+<text x="418.0" y="672.0" font-size="11.5" fill="#1f4e8c" text-anchor="middle" font-weight="normal">8 (1000b)</text>
+<text x="545.0" y="672.0" font-size="11.5" fill="#1f4e8c" text-anchor="middle" font-weight="bold">CA 4E 00 01</text>
+<text x="545.0" y="687.0" font-size="11.5" fill="#1f4e8c" text-anchor="middle" font-weight="bold">DE AD BE EF</text>
+<text x="690.0" y="672.0" font-size="11.5" fill="#1f4e8c" text-anchor="middle" font-weight="bold">0x24CC</text>
+<text x="767.0" y="672.0" font-size="11.5" fill="#1f4e8c" text-anchor="middle" font-weight="normal">1</text>
+<text x="801.0" y="672.0" font-size="11.5" fill="#1f4e8c" text-anchor="middle" font-weight="normal">0 *</text>
+<text x="835.0" y="672.0" font-size="11.5" fill="#1f4e8c" text-anchor="middle" font-weight="normal">1</text>
+<text x="894.0" y="672.0" font-size="11.5" fill="#1f4e8c" text-anchor="middle" font-weight="normal">1111111</text>
+<text x="968.0" y="672.0" font-size="11.5" fill="#1f4e8c" text-anchor="middle" font-weight="normal">111</text>
+<line x1="120" y1="724" x2="1000" y2="724" stroke="#555" stroke-width="1.2" marker-start="url(#a)" marker-end="url(#a)"/>
+<line x1="120" y1="717" x2="120" y2="731" stroke="#555"/><line x1="1000" y1="717" x2="1000" y2="731" stroke="#555"/>
+<rect x="346.75" y="712.0" width="426.50000000000006" height="21.0" fill="#fff"/>
+<text x="560.0" y="729.2" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">Classic CAN 2.0A data frame (used by this project)</text>
+<text x="60.0" y="772.0" font-size="12" fill="#444" text-anchor="start" font-weight="normal">This project: 125 kbit/s (8 µs per bit); SOF→EOF = 98 bits + 4 stuff bits + 10 delimiter/EOF bits = 112 bits ≈ 0.9 ms.</text>
+<text x="60.0" y="791.0" font-size="12" fill="#444" text-anchor="start" font-weight="normal">RRS: remote request substitution (always 0 in CAN FD) · FDF: FD format (1 = CAN FD, 0 = classic) · BRS: bit-rate switch · ESI: error state indicator</text>
+<text x="60.0" y="810.0" font-size="12" fill="#444" text-anchor="start" font-weight="normal">RTR: 0 = data frame, 1 = remote frame · IDE: 0 = 11-bit ID · r/r0: reserved · DEL: delimiter (recessive) · EOF: end of frame · ITM: intermission (interframe space)</text>
+<text x="60.0" y="829.0" font-size="12" fill="#444" text-anchor="start" font-weight="normal">* ACK slot: a receiving node drives it to 0. On PA12 it stays 1 (no ACK shown) in loopback mode, where the chip acknowledges internally.</text>
+<text x="60.0" y="848.0" font-size="12" fill="#444" text-anchor="start" font-weight="normal">Stuff bits (one opposite bit after five equal bits) are inserted from SOF to the end of the CRC sequence; they are not shown. STM32F091 bxCAN supports classic CAN only.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo3MzFjOWI3Yi1jMTFiLTQ2OWMtOWJmYS04ODJjNDY4YzE0YjgAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaKaY4qyAKFx/DCROQySVBlYAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo0YzZmNDIxMC0wODc4LTRmZTMtYmFmMS02NzYzYzQyNjBlMjVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNotJlSVRHL7VB8U9dIl/ytDgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggsB0HoFgUJ4WOR0NEFgdKMiFRUyejomVcwHypPswSbBOkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaDzBGukYZlU8ubtSN7T+xVAAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIMZYIMHAXvqnyWBxYP/Svk7KtBzAY6yOpe0XQ4doWR3SZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GWCqZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjczMWM5YjdiLWMxMWItNDY5Yy05YmZhLTg4MmM0NjhjMTRiOC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmQyOWMwNmUxLTkxNmQtNGY2NC05MTQyLTkzMTc5N2Q1N2U3NHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCwHQegWBQnhY5HQ0QWB0oyIVFTJ6OiZVzAfKk+zBJsE6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggZW2k8axTKaX7MtwIyKivnc2RdY5Whgge3yIUoiwMunmiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggYX2XRFO99xkuCYe/Ol4KCKQUQObe5QrzG3GT6UL3cE50Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQFG2Q5Huo8MaF/gD6BBBkZiQENYNY6dGZL6wOZ9NZUHLWp4KCr8DY8jDRIjb3MbbjM/u9wHkaW5K0fst/44ujo0=</c2pa:manifest></metadata></svg>
