@@ -4,9 +4,9 @@ This guide introduces the CAN concepts used by this example before walking throu
 
 It also documents a **real bench session**: how the frame was captured with a logic analyzer without any CAN transceiver (loopback mode), what the results look like, and every problem we hit on the way and how it was fixed (see [section 9](#9-problems-we-hit-and-how-they-were-fixed)).
 
-![Classic CAN 2.0 standard data frame layout](can-frame.svg)
+![CAN FD data frame (top) compared with the classic CAN data frame used by this project (bottom)](images/can-frame-fd-vs-classic.svg)
 
-The frame layout above shows the fields on the bus. In this project, bxCAN builds the frame fields and checks the received frame; the application supplies the identifier and payload. The CRC, ACK, and frame delimiters are handled by the controller.
+The diagram compares a **CAN FD** data frame (top) with the **classic CAN 2.0** data frame (bottom). This project uses the **classic frame**: the STM32F091 bxCAN peripheral supports classic CAN only. The dashed lines show which parts of the two frames correspond. In this project, bxCAN builds the frame fields and checks the received frame; the application supplies only the identifier and payload. SOF, stuff bits, CRC, ACK, and delimiters are handled by the controller. Every field is explained in [section 1](#the-classic-can-frame-field-by-field).
 
 **Quick start (no transceiver, logic analyzer only):**
 
@@ -50,6 +50,55 @@ This project periodically sends a **classic CAN 2.0 standard data frame**:
 CAN’s ACK slot is a bus-level acknowledgement: at least one correctly receiving node drives the ACK bit dominant. The transmitting node does not acknowledge its own frame. Therefore, successful transmission in **normal mode** requires a second active node configured for the same bitrate. A CAN analyzer in listen-only/silent mode can observe frames but usually does not acknowledge them. (In **loopback mode**, used for the bench test below, the controller handles this internally.)
 
 For reception, bxCAN first checks each valid frame against its acceptance filters. A matching frame is placed in an RX FIFO until firmware reads and releases it. This example configures a catch-all filter, so it accepts standard and extended identifiers into FIFO0.
+
+### The classic CAN frame, field by field
+
+The bottom row of the diagram, with the values this firmware actually sends (`0x123`, 8 bytes, at 125 kbit/s → 8 µs per bit):
+
+| Field | Bits | Meaning | Value in this project |
+| --- | --- | --- | --- |
+| **Bus idle** | — | No node transmits; the bus stays recessive (logic 1, high on PA12) | high |
+| **SOF** – Start of Frame | 1 | One dominant bit; every node synchronizes on its falling edge | `0` |
+| **Identifier** | 11 | Message ID and priority. Lower value wins arbitration | `0x123` = `001 0010 0011` |
+| **RTR** – Remote Transmission Request | 1 | `0` = data frame, `1` = remote frame (request) | `0` (data frame) |
+| **IDE** – Identifier Extension | 1 | `0` = standard 11-bit ID, `1` = extended 29-bit ID | `0` (standard) |
+| **r0** – reserved | 1 | Reserved, sent dominant | `0` |
+| **DLC** – Data Length Code | 4 | Number of data bytes, 0–8 | `8` = `1000` |
+| **Data Field** | 0–64 | 0–8 payload bytes, byte 0 first, MSB first | `CA 4E 00 01 DE AD BE EF` (64 bits) |
+| **CRC** | 15 | CRC-15 over SOF…Data, computed by bxCAN | `0x24CC` |
+| **CRC delimiter (DEL)** | 1 | Recessive separator | `1` |
+| **ACK slot** | 1 | Transmitter sends recessive; **every receiver that got the frame correctly overwrites it with dominant** | `0` with a second node · seen as `1` (“N”) on PA12 in loopback |
+| **ACK delimiter (DEL)** | 1 | Recessive separator | `1` |
+| **EOF** – End of Frame | 7 | Seven recessive bits | `1111111` |
+| **ITM** – Intermission | 3 | Recessive gap before the next frame may start | `111` |
+
+**Bit stuffing:** from SOF to the end of the CRC, after five equal bits in a row the transmitter inserts one opposite bit so receivers stay synchronized. Receivers remove them automatically. This frame contains **4 stuff bits**.
+
+**Length of this frame at 125 kbit/s:**
+
+```text
+SOF … CRC      98 bits + 4 stuff bits = 102 bits   →  816 µs
++ CRC DEL, ACK, ACK DEL, EOF (10 bits)  = 112 bits   →  896 µs
++ intermission (3 bits)                 = 115 bits   →  920 µs before the bus can carry the next frame
+```
+
+These numbers match the logic-analyzer capture in [section 8](#8-results).
+
+### CAN FD — what is different (for reference)
+
+The top row of the diagram is a **CAN FD** (Flexible Data-rate) frame. This project does **not** use it, because bxCAN cannot send or receive CAN FD frames. You need an FDCAN peripheral for that, for example on STM32G0, G4, H5 or H7. The differences:
+
+| | Classic CAN (this project) | CAN FD |
+| --- | --- | --- |
+| Bit after the identifier | **RTR** (remote request possible) | **RRS**, always dominant (no remote frames) |
+| Frame-format bit | **r0** (reserved) | **FDF** = 1 marks the frame as CAN FD |
+| Extra control bits | — | **res**, **BRS** (Bit Rate Switch), **ESI** (Error State Indicator) |
+| Payload | 0–8 bytes | 0–64 bytes (DLC 9–15 = 12, 16, 20, 24, 32, 48, 64 bytes) |
+| Bit rate | one rate for the whole frame (here 125 kbit/s) | nominal rate for arbitration; if **BRS = 1** the **data phase** (from BRS to the CRC delimiter) runs faster, e.g. 2–5 Mbit/s |
+| CRC field | CRC-15 | **stuff count** (4 bits) + CRC-17 (≤ 16 bytes) or CRC-21 (> 16 bytes) |
+| ACK, EOF, intermission | same | same |
+
+The arbitration part (SOF, identifier) and the end of the frame (ACK, EOF, intermission) are the same in both formats. That is why the two rows line up at the start and the end.
 
 ### Bitrate and termination
 
@@ -135,7 +184,7 @@ Src/main.c            Periodic sender, RX polling/display, UART status
 Src/uart.c            Blocking USART2 driver used for status output
 Startup/              Cortex-M0 startup and interrupt vector table
 STM32F091RCTX_FLASH.ld Flash and RAM layout
-images/               Bench photo, wiring schematic, logic-analyzer and terminal screenshots
+images/               Frame diagram, bench photo, wiring schematic, logic-analyzer and terminal screenshots
 ```
 
 `Inc/clock_config.h` records the assumed 8 MHz system/APB1 clock. If the clock tree changes, recalculate the CAN BTR fields in `Src/can.c`; the bitrate must match the other bus nodes.
